@@ -9,4 +9,7 @@
 [mvvm](https://github.com/ivacf/archi)
   Repository that showcases 3 Android app architectures: "Standard Android", MVP and MVVM. The exact same app is built 3 times following the different patterns.
 
+[RxJava](https://github.com/ReactiveX/RxJava)
+RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM.
+
 
